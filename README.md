@@ -5,7 +5,7 @@
 <h1 align="center">Raphael Muthu</h1>
 
 <p align="center">
-  <b>Embedded & Applied AI &nbsp;&middot;&nbsp; Hardware Systems &nbsp;&middot;&nbsp; Quantum Computing</b>
+  <b>Embedded & Applied AI &nbsp;&middot;&nbsp; Hardware Systems &nbsp;&middot;&nbsp; Quantum Computing &nbsp;&middot;&nbsp; Computational Biology</b>
 </p>
 
 <p align="center">
